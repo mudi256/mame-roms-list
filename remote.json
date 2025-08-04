@@ -1,6 +1,6 @@
 {
-    "imgBase": "http://server1.livetvindia.co.in:25461/roms/img/",
-    "romBase": "http://server1.livetvindia.co.in:25461/roms/",
+    "imgBase": "",
+    "romBase": "",
     "games": [
       {
         "filename": "tmnt",
