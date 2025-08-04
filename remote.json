@@ -1,0 +1,263 @@
+{
+    "imgBase": "http://server1.livetvindia.co.in:25461/roms/img/",
+    "romBase": "http://server1.livetvindia.co.in:25461/roms/",
+    "games": [
+      {
+        "filename": "tmnt",
+        "name": "Teenage Mutant Ninja Turtles"
+      },
+      {
+        "filename": "tmnt2",
+        "name": "Teenage Mutant Ninja Turtles 2"
+      },
+      {
+        "filename": "simpsons",
+        "name": "The Simpsons"
+      },
+      {
+        "filename": "viostorma",
+        "name": "Violent Storm"
+      },
+      {
+        "filename": "samuraia",
+        "name": "Samurai Aces"
+      },
+      {
+        "filename": "shadfrcej",
+        "name": "Shadow Force"
+      },
+      {
+        "filename": "dinoj",
+        "name": "Musthafa Boss Edition"
+      },
+      {
+        "filename": "dinou",
+        "name": "Musthafa Gold Edition"
+      },
+      {
+        "filename": "captcomm",
+        "name": "Captain Commando"
+      },
+      {
+        "filename": "ffight",
+        "name": "Final Fight"
+      },
+      {
+        "filename": "mslug",
+        "name": "MSlug 1"
+      },
+      {
+        "filename": "mslug2",
+        "name": "MSlug 2"
+      },
+      {
+        "filename": "mslug3",
+        "name": "MSlug 3"
+      },
+      {
+        "filename": "mslug4",
+        "name": "MSlug 4"
+      },
+      {
+        "filename": "mslug5",
+        "name": "MSlug 5"
+      },
+      {
+        "filename": "mslug3b6",
+        "name": "MSlug 6"
+      },
+      {
+        "filename": "mslugx",
+        "name": "MSlug X"
+      },
+      {
+        "filename": "pang",
+        "name": "Pang"
+      },
+      {
+        "filename": "pang3",
+        "name": "Pang 3"
+      },
+      {
+        "filename": "snowbros",
+        "name": "Snow Bros"
+      },
+      {
+        "filename": "wof",
+        "name": "Warriors of Fate"
+      },
+      {
+        "filename": "punisher",
+        "name": "The Punisher"
+      },
+      {
+        "filename": "wwfmania",
+        "name": "WrestleMania"
+      },
+      {
+        "filename": "denjinmk",
+        "name": "Denjin Makai"
+      },
+      {
+        "filename": "grdians",
+        "name": "Denjin Makai II"
+      },
+      {
+        "filename": "nemo",
+        "name": "Nemo"
+      },
+      {
+        "filename": "avsp",
+        "name": "Alien vs Predator"
+      },
+      {
+        "filename": "mvsc",
+        "name": "Marvel vs Capcom"
+      },
+      {
+        "filename": "willowj",
+        "name": "Willow"
+      },
+      {
+        "filename": "ghouls",
+        "name": "Ghouls n Ghosts"
+      },
+      {
+        "filename": "3wonders",
+        "name": "Three Wonders"
+      },
+      {
+        "filename": "aerofgt",
+        "name": "Aero Fighters"
+      },
+      {
+        "filename": "sonicwi2",
+        "name": "Aero Fighters 2"
+      },
+      {
+        "filename": "aerofgts",
+        "name": "Aero Fighters Special"
+      },
+      {
+        "filename": "tdragon",
+        "name": "Thunder Dragon"
+      },
+      {
+        "filename": "tdragon2",
+        "name": "Thunder Dragon 2"
+      },
+      {
+        "filename": "ssriders",
+        "name": "Sunset Rider"
+      },
+      {
+        "filename": "hook",
+        "name": "Hook"
+      },
+      {
+        "filename": "mutnat",
+        "name": "Mutation Nation"
+      },
+      {
+        "filename": "ninjak",
+        "name": "The Ninja Kids"
+      },
+      {
+        "filename": "powerins",
+        "name": "Power Instinct"
+      },
+      {
+        "filename": "pwrinst2",
+        "name": "Power Instinct 2"
+      },
+      {
+        "filename": "fatfury1",
+        "name": "Fatal Fury"
+      },
+      {
+        "filename": "fatfury2",
+        "name": "Fatal Fury 2"
+      },
+      {
+        "filename": "fatfury3",
+        "name": "Fatal Fury 3"
+      },
+      {
+        "filename": "fatfursp",
+        "name": "Fatal Fury Special"
+      },
+      {
+        "filename": "sengoku",
+        "name": "Sengoku"
+      },
+      {
+        "filename": "sengoku2",
+        "name": "Sengoku 2"
+      },
+      {
+        "filename": "sengoku3",
+        "name": "Sengoku 3"
+      },
+      {
+        "filename": "nitd",
+        "name": "Nightmare in the Dark"
+      },
+      {
+        "filename": "snowbro2",
+        "name": "Snow Bros 2"
+      },
+      {
+        "filename": "uballoon",
+        "name": "Ultra Baloon"
+      },
+      {
+        "filename": "svcsplus",
+        "name": "SNK vs. Capcom - SVC Chaos Super Plus"
+      },
+      {
+        "filename": "arabfgt",
+        "name": "Arabian Fight"
+      },
+      {
+        "filename": "doubledr",
+        "name": "Double Dragon"
+      },
+      {
+        "filename": "hardhead",
+        "name": "Hardhead"
+      },
+      {
+        "filename": "hardhead2",
+        "name": "Hardhead 2"
+      },
+      {
+        "filename": "nslasher",
+        "name": "Night Slashers"
+      },
+      {
+        "filename": "tophuntr",
+        "name": "Top Hunter - Roddy n Cathy"
+      },
+      {
+        "filename": "neobombe",
+        "name": "Neo Bomberman"
+      },
+      {
+        "filename": "beastrzr",
+        "name": "Beastorizer"
+      },
+      {
+        "filename": "bldyror2",
+        "name": "Bloody Roar 2"
+      },
+      {
+        "filename": "rvschool",
+        "name": "Rival Schools"
+      },
+      {
+        "filename": "soulclbr",
+        "name": "Soul Calibur"
+      }
+      
+    ]
+  }
