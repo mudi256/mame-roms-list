@@ -1,263 +1,456 @@
 {
-    "imgBase": "",
-    "romBase": "",
-    "games": [
-      {
-        "filename": "tmnt",
-        "name": "Teenage Mutant Ninja Turtles"
-      },
-      {
-        "filename": "tmnt2",
-        "name": "Teenage Mutant Ninja Turtles 2"
-      },
-      {
-        "filename": "simpsons",
-        "name": "The Simpsons"
-      },
-      {
-        "filename": "viostorma",
-        "name": "Violent Storm"
-      },
-      {
-        "filename": "samuraia",
-        "name": "Samurai Aces"
-      },
-      {
-        "filename": "shadfrcej",
-        "name": "Shadow Force"
-      },
-      {
-        "filename": "dinoj",
-        "name": "Musthafa Boss Edition"
-      },
-      {
-        "filename": "dinou",
-        "name": "Musthafa Gold Edition"
-      },
-      {
-        "filename": "captcomm",
-        "name": "Captain Commando"
-      },
-      {
-        "filename": "ffight",
-        "name": "Final Fight"
-      },
-      {
-        "filename": "mslug",
-        "name": "MSlug 1"
-      },
-      {
-        "filename": "mslug2",
-        "name": "MSlug 2"
-      },
-      {
-        "filename": "mslug3",
-        "name": "MSlug 3"
-      },
-      {
-        "filename": "mslug4",
-        "name": "MSlug 4"
-      },
-      {
-        "filename": "mslug5",
-        "name": "MSlug 5"
-      },
-      {
-        "filename": "mslug3b6",
-        "name": "MSlug 6"
-      },
-      {
-        "filename": "mslugx",
-        "name": "MSlug X"
-      },
-      {
-        "filename": "pang",
-        "name": "Pang"
-      },
-      {
-        "filename": "pang3",
-        "name": "Pang 3"
-      },
-      {
-        "filename": "snowbros",
-        "name": "Snow Bros"
-      },
-      {
-        "filename": "wof",
-        "name": "Warriors of Fate"
-      },
-      {
-        "filename": "punisher",
-        "name": "The Punisher"
-      },
-      {
-        "filename": "wwfmania",
-        "name": "WrestleMania"
-      },
-      {
-        "filename": "denjinmk",
-        "name": "Denjin Makai"
-      },
-      {
-        "filename": "grdians",
-        "name": "Denjin Makai II"
-      },
-      {
-        "filename": "nemo",
-        "name": "Nemo"
-      },
-      {
-        "filename": "avsp",
-        "name": "Alien vs Predator"
-      },
-      {
-        "filename": "mvsc",
-        "name": "Marvel vs Capcom"
-      },
-      {
-        "filename": "willowj",
-        "name": "Willow"
-      },
-      {
-        "filename": "ghouls",
-        "name": "Ghouls n Ghosts"
-      },
-      {
-        "filename": "3wonders",
-        "name": "Three Wonders"
-      },
-      {
-        "filename": "aerofgt",
-        "name": "Aero Fighters"
-      },
-      {
-        "filename": "sonicwi2",
-        "name": "Aero Fighters 2"
-      },
-      {
-        "filename": "aerofgts",
-        "name": "Aero Fighters Special"
-      },
-      {
-        "filename": "tdragon",
-        "name": "Thunder Dragon"
-      },
-      {
-        "filename": "tdragon2",
-        "name": "Thunder Dragon 2"
-      },
-      {
-        "filename": "ssriders",
-        "name": "Sunset Rider"
-      },
-      {
-        "filename": "hook",
-        "name": "Hook"
-      },
-      {
-        "filename": "mutnat",
-        "name": "Mutation Nation"
-      },
-      {
-        "filename": "ninjak",
-        "name": "The Ninja Kids"
-      },
-      {
-        "filename": "powerins",
-        "name": "Power Instinct"
-      },
-      {
-        "filename": "pwrinst2",
-        "name": "Power Instinct 2"
-      },
-      {
-        "filename": "fatfury1",
-        "name": "Fatal Fury"
-      },
-      {
-        "filename": "fatfury2",
-        "name": "Fatal Fury 2"
-      },
-      {
-        "filename": "fatfury3",
-        "name": "Fatal Fury 3"
-      },
-      {
-        "filename": "fatfursp",
-        "name": "Fatal Fury Special"
-      },
-      {
-        "filename": "sengoku",
-        "name": "Sengoku"
-      },
-      {
-        "filename": "sengoku2",
-        "name": "Sengoku 2"
-      },
-      {
-        "filename": "sengoku3",
-        "name": "Sengoku 3"
-      },
-      {
-        "filename": "nitd",
-        "name": "Nightmare in the Dark"
-      },
-      {
-        "filename": "snowbro2",
-        "name": "Snow Bros 2"
-      },
-      {
-        "filename": "uballoon",
-        "name": "Ultra Baloon"
-      },
-      {
-        "filename": "svcsplus",
-        "name": "SNK vs. Capcom - SVC Chaos Super Plus"
-      },
-      {
-        "filename": "arabfgt",
-        "name": "Arabian Fight"
-      },
-      {
-        "filename": "doubledr",
-        "name": "Double Dragon"
-      },
-      {
-        "filename": "hardhead",
-        "name": "Hardhead"
-      },
-      {
-        "filename": "hardhead2",
-        "name": "Hardhead 2"
-      },
-      {
-        "filename": "nslasher",
-        "name": "Night Slashers"
-      },
-      {
-        "filename": "tophuntr",
-        "name": "Top Hunter - Roddy n Cathy"
-      },
-      {
-        "filename": "neobombe",
-        "name": "Neo Bomberman"
-      },
-      {
-        "filename": "beastrzr",
-        "name": "Beastorizer"
-      },
-      {
-        "filename": "bldyror2",
-        "name": "Bloody Roar 2"
-      },
-      {
-        "filename": "rvschool",
-        "name": "Rival Schools"
-      },
-      {
-        "filename": "soulclbr",
-        "name": "Soul Calibur"
-      }
-      
-    ]
-  }
+  "imgBase": "",
+  "romBase": "",
+  "games": [
+    {
+      "filename": "tmnt",
+      "name": "Teenage Mutant Ninja Turtles",
+      "description": "Classic Konami side-scrolling beat 'em up featuring the Ninja Turtles fighting through waves of Foot Clan enemies.",
+      "game_size": "3.5 MB",
+      "rating": 4.8,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "tmnt2",
+      "name": "Teenage Mutant Ninja Turtles 2",
+      "description": "Sequel to the original TMNT arcade game with new levels and improved graphics.",
+      "game_size": "4.2 MB",
+      "rating": 4.7,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "simpsons",
+      "name": "The Simpsons",
+      "description": "A humorous beat 'em up where the Simpsons family fights to rescue Maggie from kidnappers.",
+      "game_size": "6.0 MB",
+      "rating": 4.6,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "viostorma",
+      "name": "Violent Storm",
+      "description": "A post-apocalyptic beat 'em up by Konami featuring exaggerated moves and over-the-top action.",
+      "game_size": "10.5 MB",
+      "rating": 4.2,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "samuraia",
+      "name": "Samurai Aces",
+      "description": "Vertical scrolling shoot 'em up with samurai-themed aircraft and fast-paced gameplay.",
+      "game_size": "8.3 MB",
+      "rating": 4.0,
+      "category": "Shoot 'em up"
+    },
+    {
+      "filename": "shadfrcej",
+      "name": "Shadow Force",
+      "description": "Obscure arcade beat 'em up with shape-shifting heroes and futuristic combat.",
+      "game_size": "9.0 MB",
+      "rating": 3.7,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "dinoj",
+      "name": "Musthafa Boss Edition",
+      "description": "A special edition mod of Cadillacs and Dinosaurs with altered bosses and characters.",
+      "game_size": "12.4 MB",
+      "rating": 4.4,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "dinou",
+      "name": "Musthafa Gold Edition",
+      "description": "Fan-edited edition of Cadillacs and Dinosaurs featuring Musthafa as the lead hero.",
+      "game_size": "12.6 MB",
+      "rating": 4.5,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "captcomm",
+      "name": "Captain Commando",
+      "description": "Capcom’s futuristic beat 'em up with Captain Commando and his team fighting crime.",
+      "game_size": "9.8 MB",
+      "rating": 4.6,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "ffight",
+      "name": "Final Fight",
+      "description": "One of the most iconic side-scrolling beat 'em ups, starring Cody, Guy, and Haggar.",
+      "game_size": "8.5 MB",
+      "rating": 4.9,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "mslug",
+      "name": "MSlug 1",
+      "description": "The first Metal Slug game, known for chaotic run-and-gun action and humor.",
+      "game_size": "14.7 MB",
+      "rating": 4.8,
+      "category": "Run and Gun"
+    },
+    {
+      "filename": "mslug2",
+      "name": "MSlug 2",
+      "description": "Expanded sequel to Metal Slug with more weapons, vehicles, and bosses.",
+      "game_size": "23.5 MB",
+      "rating": 4.7,
+      "category": "Run and Gun"
+    },
+    {
+      "filename": "mslug3",
+      "name": "MSlug 3",
+      "description": "Fan-favorite Metal Slug entry with branching paths and epic bosses.",
+      "game_size": "70.8 MB",
+      "rating": 4.9,
+      "category": "Run and Gun"
+    },
+    {
+      "filename": "mslug4",
+      "name": "MSlug 4",
+      "description": "New characters and missions but considered less popular than Metal Slug 3.",
+      "game_size": "42.0 MB",
+      "rating": 4.2,
+      "category": "Run and Gun"
+    },
+    {
+      "filename": "mslug5",
+      "name": "MSlug 5",
+      "description": "Metal Slug with darker themes and a new soundtrack.",
+      "game_size": "43.7 MB",
+      "rating": 4.4,
+      "category": "Run and Gun"
+    },
+    {
+      "filename": "mslug3b6",
+      "name": "MSlug 6",
+      "description": "Later entry in the series with new playable characters and weapons.",
+      "game_size": "82.3 MB",
+      "rating": 4.5,
+      "category": "Run and Gun"
+    },
+    {
+      "filename": "mslugx",
+      "name": "MSlug X",
+      "description": "Enhanced version of Metal Slug 2 with performance fixes and new features.",
+      "game_size": "22.1 MB",
+      "rating": 4.6,
+      "category": "Run and Gun"
+    },
+    {
+      "filename": "pang",
+      "name": "Pang",
+      "description": "Puzzle-action game where players pop bouncing bubbles with harpoons.",
+      "game_size": "1.2 MB",
+      "rating": 4.0,
+      "category": "Puzzle"
+    },
+    {
+      "filename": "pang3",
+      "name": "Pang 3",
+      "description": "Expanded version of Pang with more stages and characters.",
+      "game_size": "3.5 MB",
+      "rating": 4.1,
+      "category": "Puzzle"
+    },
+    {
+      "filename": "snowbros",
+      "name": "Snow Bros",
+      "description": "Platformer where snowmen trap enemies in snowballs and roll them away.",
+      "game_size": "2.3 MB",
+      "rating": 4.4,
+      "category": "Platformer"
+    },
+    {
+      "filename": "wof",
+      "name": "Warriors of Fate",
+      "description": "Capcom’s beat 'em up set in ancient China, based on the Romance of the Three Kingdoms.",
+      "game_size": "12.0 MB",
+      "rating": 4.3,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "punisher",
+      "name": "The Punisher",
+      "description": "Capcom beat 'em up featuring The Punisher and Nick Fury cleaning up crime.",
+      "game_size": "9.2 MB",
+      "rating": 4.7,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "wwfmania",
+      "name": "WrestleMania",
+      "description": "Wrestling arcade game featuring popular WWF superstars from the early 90s.",
+      "game_size": "6.5 MB",
+      "rating": 4.0,
+      "category": "Wrestling"
+    },
+    {
+      "filename": "denjinmk",
+      "name": "Denjin Makai",
+      "description": "Side-scrolling beat 'em up with futuristic cyborg heroes.",
+      "game_size": "12.4 MB",
+      "rating": 4.0,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "grdians",
+      "name": "Denjin Makai II",
+      "description": "Expanded sequel to Denjin Makai with smoother gameplay.",
+      "game_size": "15.2 MB",
+      "rating": 4.2,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "nemo",
+      "name": "Nemo",
+      "description": "Capcom platformer based on the anime Little Nemo: Adventures in Slumberland.",
+      "game_size": "4.1 MB",
+      "rating": 3.9,
+      "category": "Platformer"
+    },
+    {
+      "filename": "avsp",
+      "name": "Alien vs Predator",
+      "description": "Capcom’s classic crossover beat 'em up featuring Predators, Colonial Marines, and Aliens.",
+      "game_size": "13.6 MB",
+      "rating": 4.8,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "mvsc",
+      "name": "Marvel vs Capcom",
+      "description": "Iconic crossover fighting game where Marvel heroes battle Capcom characters.",
+      "game_size": "84.3 MB",
+      "rating": 4.9,
+      "category": "Fighting"
+    },
+    {
+      "filename": "willowj",
+      "name": "Willow",
+      "description": "Capcom platformer based on the fantasy film Willow.",
+      "game_size": "4.8 MB",
+      "rating": 3.8,
+      "category": "Platformer"
+    },
+    {
+      "filename": "ghouls",
+      "name": "Ghouls n Ghosts",
+      "description": "Difficult platformer starring Arthur in a fight against undead monsters.",
+      "game_size": "5.3 MB",
+      "rating": 4.5,
+      "category": "Platformer"
+    },
+    {
+      "filename": "3wonders",
+      "name": "Three Wonders",
+      "description": "Capcom arcade release with three different games: platformer, shooter, and puzzle.",
+      "game_size": "8.7 MB",
+      "rating": 4.4,
+      "category": "Compilation"
+    },
+    {
+      "filename": "aerofgt",
+      "name": "Aero Fighters",
+      "description": "Vertical shoot 'em up with multiple nations’ pilots and fast-paced action.",
+      "game_size": "6.4 MB",
+      "rating": 4.1,
+      "category": "Shoot 'em up"
+    },
+    {
+      "filename": "sonicwi2",
+      "name": "Aero Fighters 2",
+      "description": "Neo Geo sequel with expanded character roster and smoother gameplay.",
+      "game_size": "12.6 MB",
+      "rating": 4.3,
+      "category": "Shoot 'em up"
+    },
+    {
+      "filename": "aerofgts",
+      "name": "Aero Fighters Special",
+      "description": "A refined version of Aero Fighters with balanced gameplay.",
+      "game_size": "13.1 MB",
+      "rating": 4.0,
+      "category": "Shoot 'em up"
+    },
+    {
+      "filename": "tdragon",
+      "name": "Thunder Dragon",
+      "description": "Classic vertical shooter featuring futuristic helicopters.",
+      "game_size": "3.9 MB",
+      "rating": 3.9,
+      "category": "Shoot 'em up"
+    },
+    {
+      "filename": "tdragon2",
+      "name": "Thunder Dragon 2",
+      "description": "Sequel to Thunder Dragon with enhanced visuals and enemies.",
+      "game_size": "4.5 MB",
+      "rating": 4.1,
+      "category": "Shoot 'em up"
+    },
+    {
+      "filename": "ssriders",
+      "name": "Sunset Rider",
+      "description": "Western-themed run-and-gun arcade classic by Konami.",
+      "game_size": "8.1 MB",
+      "rating": 4.7,
+      "category": "Run and Gun"
+    },
+    {
+      "filename": "hook",
+      "name": "Hook",
+      "description": "Arcade beat 'em up based on the Peter Pan-inspired Hook movie.",
+      "game_size": "5.6 MB",
+      "rating": 3.9,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "mutnat",
+      "name": "Mutation Nation",
+      "description": "Neo Geo beat 'em up with mutants in a futuristic city.",
+      "game_size": "11.2 MB",
+      "rating": 4.2,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "ninjak",
+      "name": "The Ninja Kids",
+      "description": "Quirky beat 'em up with puppet-like ninja heroes.",
+      "game_size": "7.9 MB",
+      "rating": 4.0,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "powerins",
+      "name": "Power Instinct",
+      "description": "Unusual fighting game featuring quirky characters and humor.",
+      "game_size": "10.7 MB",
+      "rating": 3.8,
+      "category": "Fighting"
+    },
+    {
+      "filename": "pwrinst2",
+      "name": "Power Instinct 2",
+      "description": "Sequel to Power Instinct with expanded character roster.",
+      "game_size": "12.1 MB",
+      "rating": 4.0,
+      "category": "Fighting"
+    },
+    {
+      "filename": "fatfury1",
+      "name": "Fatal Fury",
+      "description": "SNK’s early fighting game introducing Terry Bogard and Geese Howard.",
+      "game_size": "5.4 MB",
+      "rating": 4.3,
+      "category": "Fighting"
+    },
+    {
+      "filename": "fatfury2",
+      "name": "Fatal Fury 2",
+      "description": "Sequel adding more fighters and smoother gameplay.",
+      "game_size": "8.3 MB",
+      "rating": 4.4,
+      "category": "Fighting"
+    },
+    {
+      "filename": "fatfury3",
+      "name": "Fatal Fury 3",
+      "description": "Expanded Fatal Fury with more fluid mechanics and new characters.",
+      "game_size": "17.5 MB",
+      "rating": 4.2,
+      "category": "Fighting"
+    },
+    {
+      "filename": "fatfursp",
+      "name": "Fatal Fury Special",
+      "description": "Polished edition of Fatal Fury 2 with balance tweaks.",
+      "game_size": "15.7 MB",
+      "rating": 4.5,
+      "category": "Fighting"
+    },
+    {
+      "filename": "sengoku",
+      "name": "Sengoku",
+      "description": "Beat 'em up with mystical warriors fighting demons in feudal Japan.",
+      "game_size": "7.6 MB",
+      "rating": 4.0,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "sengoku2",
+      "name": "Sengoku 2",
+      "description": "Improved sequel with more enemies and powers.",
+      "game_size": "11.5 MB",
+      "rating": 4.2,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "sengoku3",
+      "name": "Sengoku 3",
+      "description": "Final Sengoku game with flashy combos and animations.",
+      "game_size": "28.3 MB",
+      "rating": 4.3,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "nitd",
+      "name": "Nightmare in the Dark",
+      "description": "Gothic horror-themed platformer where a gravekeeper fights undead.",
+      "game_size": "12.9 MB",
+      "rating": 4.2,
+      "category": "Platformer"
+    },
+    {
+      "filename": "snowbro2",
+      "name": "Snow Bros 2",
+      "description": "Sequel to Snow Bros with new levels and bosses.",
+      "game_size": "3.8 MB",
+      "rating": 4.2,
+      "category": "Platformer"
+    },
+    {
+      "filename": "uballoon",
+      "name": "Ultra Baloon",
+      "description": "Obscure puzzle-platformer featuring balloon-based attacks.",
+      "game_size": "2.1 MB",
+      "rating": 3.6,
+      "category": "Puzzle"
+    },
+    {
+      "filename": "svcsplus",
+      "name": "SNK vs. Capcom - SVC Chaos Super Plus",
+      "description": "Fighting crossover between Capcom and SNK characters with hacked enhancements.",
+      "game_size": "66.3 MB",
+      "rating": 4.5,
+      "category": "Fighting"
+    },
+    {
+      "filename": "arabfgt",
+      "name": "Arabian Fight",
+      "description": "Sega beat 'em up with Arabian-themed characters and magic.",
+      "game_size": "12.5 MB",
+      "rating": 3.9,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "doubledr",
+      "name": "Double Dragon",
+      "description": "Classic beat 'em up where brothers Billy and Jimmy fight street gangs.",
+      "game_size": "1.8 MB",
+      "rating": 4.6,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "hardhead",
+      "name": "Hardhead",
+      "description": "Obscure Korean platformer with comical characters.",
+      "game_size": "1.6 MB",
+      "rating": 3.5,
+      "category": "Platformer"
+    },
+    {
+      "filename": "hardhead2",
+      "name": "Hardhead 2",
+      "description": "Sequel to Hardhead with
