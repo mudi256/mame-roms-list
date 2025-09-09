@@ -1,6 +1,4 @@
 {
-  "imgBase": "",
-  "romBase": "",
   "games": [
     {
       "filename": "tmnt",
@@ -453,4 +451,66 @@
     {
       "filename": "hardhead2",
       "name": "Hardhead 2",
-      "description": "Sequel to Hardhead with
+      "description": "Sequel to Hardhead with more bizarre humor and levels.",
+      "game_size": "2.4 MB",
+      "rating": 3.6,
+      "category": "Platformer"
+    },
+    {
+      "filename": "nslasher",
+      "name": "Night Slashers",
+      "description": "Horror-themed beat 'em up where monster hunters fight zombies and vampires.",
+      "game_size": "14.9 MB",
+      "rating": 4.3,
+      "category": "Beat 'em up"
+    },
+    {
+      "filename": "tophuntr",
+      "name": "Top Hunter - Roddy n Cathy",
+      "description": "Unique platformer with stretchy-arm mechanics on Neo Geo.",
+      "game_size": "16.8 MB",
+      "rating": 4.1,
+      "category": "Platformer"
+    },
+    {
+      "filename": "neobombe",
+      "name": "Neo Bomberman",
+      "description": "Bomberman title for Neo Geo with multiplayer action.",
+      "game_size": "15.3 MB",
+      "rating": 4.3,
+      "category": "Action"
+    },
+    {
+      "filename": "beastrzr",
+      "name": "Beastorizer",
+      "description": "Fighting game where humans transform into beasts during battles (also known as Bloody Roar).",
+      "game_size": "110.2 MB",
+      "rating": 4.4,
+      "category": "Fighting"
+    },
+    {
+      "filename": "bldyror2",
+      "name": "Bloody Roar 2",
+      "description": "Sequel to Beastorizer with new characters and transformations.",
+      "game_size": "130.4 MB",
+      "rating": 4.5,
+      "category": "Fighting"
+    },
+    {
+      "filename": "rvschool",
+      "name": "Rival Schools",
+      "description": "Capcom’s 3D team-based fighting game set in a high school environment.",
+      "game_size": "220.7 MB",
+      "rating": 4.4,
+      "category": "Fighting"
+    },
+    {
+      "filename": "soulclbr",
+      "name": "Soul Calibur",
+      "description": "Legendary 3D weapon-based fighting game by Namco.",
+      "game_size": "240.3 MB",
+      "rating": 4.9,
+      "category": "Fighting"
+    }
+  ]
+}
